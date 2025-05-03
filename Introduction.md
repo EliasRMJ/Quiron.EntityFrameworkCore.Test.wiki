@@ -1,4 +1,4 @@
-To accelerate the development of more robust systems, the **"Quiron.EntityFrameworkCore"** package was created. With all the features offered and the best practices and methodology currently used, you will focus on developing your business in the application, without wasting time creating persistence methods and filters.
+The "Quiron.EntityFrameworkCore" package was created to facilitate the development of a new project. It was designed to offer the main features already existing in 'EntityFrameworkCore' in a customized way and using the best development practices. As with all system development, it is necessary to keep in mind the organization of the project and folder. "Quiron.EntityFrameworkCore" already provides an example of best practices that can be extended to your project, thus allowing you to focus on organizing the business rules.
 
 ## Begin
 First you need to download the 'Quiron.EntityFrameworkCore' package and add it to your project.
