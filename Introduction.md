@@ -1,0 +1,1 @@
+To accelerate the development of more robust systems, the **"Quiron.EntityFrameworkCore"** package was created. With all the features offered and the best practices and methodology currently used, you will focus on developing your business in the application, without wasting time creating persistence methods and filters.
