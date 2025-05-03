@@ -1,4 +1,0 @@
-* Repositorys
-* Services
-* AppServices
-* Entities
