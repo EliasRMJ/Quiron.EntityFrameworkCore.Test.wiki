@@ -2,6 +2,12 @@ The "Quiron.EntityFrameworkCore" package was created to facilitate the developme
 
 To start using the package, go to 'nuget' (https://www.nuget.org/packages/Quiron.EntityFrameworkCore) and download it, install it in your project using the command below. To help you better understand how to use all the features that the package offers, download the test project where you will be shown how to structure the folders, how to implement or extend the base classes, and how to call the methods in practice.
 
+Install via NuGet:
+
+```bash
+dotnet add package Quiron.EntityFrameworkCore
+```
+
 ## See below for other useful packages
 
 - ✅ Quiron.Mail
